@@ -1,6 +1,6 @@
 import { useState, useEffect, useCallback, createContext, useContext } from "react";
 
-const API = "https://devboard-iflx.onrender.com";
+const API = "https://devboard-iflx.onrender.com/api";
 
 // ─── Auth Context ────────────────────────────────────────────────────────────
 const AuthCtx = createContext(null);
